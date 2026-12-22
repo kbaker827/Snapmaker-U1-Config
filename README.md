@@ -1,4 +1,7 @@
 # Snapmaker U1 Config
+
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 This configuration has been extensively tested on my U1.
 
 No problems have arisen. Tool changes have always worked reliably.
